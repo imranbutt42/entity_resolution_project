@@ -1,0 +1,13 @@
+version: '3.8'
+
+services:
+  postgres_db:
+    image: postgres:latest
+    container_name: intern_db_container
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: password
+      POSTGRES_DB: sugar_mills_db   # <-- Yahan sugar_mills_db kar dein
+    ports:
+      - "5433:5432"
+    restart: always

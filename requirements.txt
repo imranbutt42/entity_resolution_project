@@ -1,0 +1,3 @@
+pandas
+rapidfuzz
+psycopg2-binary

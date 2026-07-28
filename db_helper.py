@@ -30,7 +30,7 @@ def add_new_alias_to_entity(entity_id, cleaned_name, raw_name):
         print(f"Error saving alias: {e}")
     finally:
         cursor.close()
-        conn.close()
+        conn.close() 
 
 def lookup_existing_alias(cleaned_name):
     """Layer 2 SQL Lookup: Check karta hai ke cleaned_name 'sugar_mill_aliases'
